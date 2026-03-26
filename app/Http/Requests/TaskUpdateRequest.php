@@ -27,7 +27,7 @@ class TaskUpdateRequest extends FormRequest
             'description' => 'nullable|string',
             'status' => 'sometimes|required|in:pending,in_progress,done',
             'priority' => 'sometimes|required|in:low,medium,high',
-            'due_date' => 'nullable|date',
+            'due_date' => 'nullable|date|after_or_equal:today',
         ];
     }
 }
